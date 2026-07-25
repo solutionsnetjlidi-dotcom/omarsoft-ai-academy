@@ -1,0 +1,1 @@
+# omarsoft-ai-academy
